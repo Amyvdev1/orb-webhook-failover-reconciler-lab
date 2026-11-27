@@ -1,0 +1,14 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_failover_rerun_duplicates_found (test_lab.OrbWebhooks.test_failover_rerun_duplicates_found) ... ok
+test_keyed_dedupe_is_exactly_once (test_lab.OrbWebhooks.test_keyed_dedupe_is_exactly_once) ... ok
+test_missing_webhook_flagged (test_lab.OrbWebhooks.test_missing_webhook_flagged) ... ok
+test_negative_no_failover_no_findings (test_lab.OrbWebhooks.test_negative_no_failover_no_findings) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
